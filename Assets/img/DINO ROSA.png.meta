@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 8502c731bd010a349ab09ad8a96953b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 341012220940210288
+    second: DINO ROSA_0
+  - first:
+      213: -7970914895410978237
+    second: DINO ROSA_1
+  - first:
+      213: 5474453502579072047
+    second: DINO ROSA_2
+  - first:
+      213: -8926521766524369558
+    second: DINO ROSA_3
+  - first:
+      213: -6959060871120340971
+    second: DINO ROSA_4
+  - first:
+      213: 4037755948174508132
+    second: DINO ROSA_5
+  - first:
+      213: 6530364505281101799
+    second: DINO ROSA_6
+  - first:
+      213: 6280883446004123759
+    second: DINO ROSA_7
+  - first:
+      213: 6714084489003041739
+    second: DINO ROSA_8
+  - first:
+      213: -6436364816217579729
+    second: DINO ROSA_9
+  - first:
+      213: 3760520794120302069
+    second: DINO ROSA_10
+  - first:
+      213: 1323287604180701760
+    second: DINO ROSA_11
+  - first:
+      213: 5376106711493576333
+    second: DINO ROSA_12
+  - first:
+      213: 3301136808737671465
+    second: DINO ROSA_13
+  - first:
+      213: 8665729277888140389
+    second: DINO ROSA_14
+  - first:
+      213: 1473226849864844827
+    second: DINO ROSA_15
+  - first:
+      213: 4961778084134254944
+    second: DINO ROSA_16
+  - first:
+      213: 8243565845395244547
+    second: DINO ROSA_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DINO ROSA_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 52
+        width: 469
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0705535eec48bb400800000000000000
+      internalID: 341012220940210288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_1
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 41
+        width: 469
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342a824622f916190800000000000000
+      internalID: -7970914895410978237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_2
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 57
+        width: 469
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c5e98a47a29fb40800000000000000
+      internalID: 5474453502579072047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_3
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 41
+        width: 469
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65c5828fbf9e1480800000000000000
+      internalID: -8926521766524369558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_4
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 52
+        width: 469
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5183d8622037c6f90800000000000000
+      internalID: -6959060871120340971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_5
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 93
+        width: 494
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46089a454adf80830800000000000000
+      internalID: 4037755948174508132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_6
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 101
+        width: 504
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef791f0be380aa50800000000000000
+      internalID: 6530364505281101799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_7
+      rect:
+        serializedVersion: 2
+        x: 3478
+        y: 154
+        width: 536
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6805b2773e2a2750800000000000000
+      internalID: 6280883446004123759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_8
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 143
+        width: 539
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc38cfe15483d2d50800000000000000
+      internalID: 6714084489003041739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_9
+      rect:
+        serializedVersion: 2
+        x: 4589
+        y: 39
+        width: 409
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f578c0d407da6a0800000000000000
+      internalID: -6436364816217579729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_10
+      rect:
+        serializedVersion: 2
+        x: 5016
+        y: 45
+        width: 408
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fda208fcbd003430800000000000000
+      internalID: 3760520794120302069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_11
+      rect:
+        serializedVersion: 2
+        x: 5442
+        y: 32
+        width: 356
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0425ede90134d5210800000000000000
+      internalID: 1323287604180701760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_12
+      rect:
+        serializedVersion: 2
+        x: 5816
+        y: 42
+        width: 420
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d860b2df194cb9a40800000000000000
+      internalID: 5376106711493576333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_13
+      rect:
+        serializedVersion: 2
+        x: 6254
+        y: 9
+        width: 465
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92986c7ff6effcd20800000000000000
+      internalID: 3301136808737671465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_14
+      rect:
+        serializedVersion: 2
+        x: 6737
+        y: 36
+        width: 539
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56499308ddad24870800000000000000
+      internalID: 8665729277888140389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_15
+      rect:
+        serializedVersion: 2
+        x: 7294
+        y: 36
+        width: 539
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1603c3b304f17410800000000000000
+      internalID: 1473226849864844827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_16
+      rect:
+        serializedVersion: 2
+        x: 7851
+        y: 36
+        width: 539
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069f32ff0e6cbd440800000000000000
+      internalID: 4961778084134254944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DINO ROSA_17
+      rect:
+        serializedVersion: 2
+        x: 8408
+        y: 52
+        width: 469
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3068359c577076270800000000000000
+      internalID: 8243565845395244547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DINO ROSA_0: 341012220940210288
+      DINO ROSA_1: -7970914895410978237
+      DINO ROSA_10: 3760520794120302069
+      DINO ROSA_11: 1323287604180701760
+      DINO ROSA_12: 5376106711493576333
+      DINO ROSA_13: 3301136808737671465
+      DINO ROSA_14: 8665729277888140389
+      DINO ROSA_15: 1473226849864844827
+      DINO ROSA_16: 4961778084134254944
+      DINO ROSA_17: 8243565845395244547
+      DINO ROSA_2: 5474453502579072047
+      DINO ROSA_3: -8926521766524369558
+      DINO ROSA_4: -6959060871120340971
+      DINO ROSA_5: 4037755948174508132
+      DINO ROSA_6: 6530364505281101799
+      DINO ROSA_7: 6280883446004123759
+      DINO ROSA_8: 6714084489003041739
+      DINO ROSA_9: -6436364816217579729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

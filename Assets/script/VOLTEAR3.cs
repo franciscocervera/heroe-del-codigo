@@ -1,0 +1,194 @@
+using UnityEngine;
+using TMPro;
+using UnityEngine.InputSystem;
+using System.Collections;
+
+public class Voltear3 : MonoBehaviour
+{
+    [Header("Referencia al jugador")]
+    public Transform player;
+
+    [Header("Control de diálogo")]
+    [SerializeField] private GameObject dialoguePanel;
+    [SerializeField] private TMP_Text dialogueText;
+
+    [Header("Indicador de interacción")]
+    public GameObject interactionIcon;
+
+    [Header("Líneas de diálogo")]
+    [SerializeField, TextArea(4, 6)] private string[] dialogueLines;
+
+    [Header("Opciones")]
+    [SerializeField] private float letraPorLetraVelocidad = 0.05f;
+
+    private bool isPlayerInRange = false;
+    private bool facingRight = true;
+    private bool originalFacingRight = true;
+
+    private int currentLineIndex = 0;
+    private bool isDialogueActive = false;
+    private Coroutine typingCoroutine;
+    private bool isTyping = false;
+
+    void Start()
+    {
+        originalFacingRight = transform.localScale.x > 0;
+        facingRight = originalFacingRight;
+
+        if (dialoguePanel != null)
+            dialoguePanel.SetActive(false);
+
+        if (interactionIcon != null)
+            interactionIcon.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (player != null && isPlayerInRange)
+        {
+            LookAtPlayer();
+        }
+
+        if (Keyboard.current != null && Keyboard.current.leftCtrlKey.wasPressedThisFrame)
+        {
+            Interactuar();
+        }
+
+        if (!isPlayerInRange && isDialogueActive)
+            EndDialogue();
+    }
+
+    public void Interactuar()
+    {
+        if (!isPlayerInRange)
+            return;
+
+        if (!isDialogueActive)
+        {
+            StartDialogue();
+        }
+        else
+        {
+            if (isTyping)
+            {
+                if (typingCoroutine != null)
+                    StopCoroutine(typingCoroutine);
+
+                dialogueText.text = dialogueLines[currentLineIndex];
+                isTyping = false;
+            }
+            else
+            {
+                AdvanceDialogue();
+            }
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            isPlayerInRange = true;
+
+            if (interactionIcon != null)
+                interactionIcon.SetActive(true);
+
+            LookAtPlayer();
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            isPlayerInRange = false;
+            EndDialogue();
+
+            if (interactionIcon != null)
+                interactionIcon.SetActive(false);
+
+            if (facingRight != originalFacingRight)
+                Flip();
+        }
+    }
+
+    private void LookAtPlayer()
+    {
+        if (player == null)
+            return;
+
+        if (player.position.x > transform.position.x && !facingRight)
+            Flip();
+        else if (player.position.x < transform.position.x && facingRight)
+            Flip();
+    }
+
+    private void Flip()
+    {
+        facingRight = !facingRight;
+
+        Vector3 scale = transform.localScale;
+        scale.x *= -1;
+        transform.localScale = scale;
+
+        if (interactionIcon != null)
+        {
+            Vector3 iconScale = interactionIcon.transform.localScale;
+            iconScale.x *= -1;
+            interactionIcon.transform.localScale = iconScale;
+        }
+    }
+
+    private void StartDialogue()
+    {
+        if (dialogueLines.Length == 0 || dialogueText == null || dialoguePanel == null)
+            return;
+
+        isDialogueActive = true;
+        currentLineIndex = 0;
+        dialoguePanel.SetActive(true);
+
+        typingCoroutine = StartCoroutine(TypeLine(dialogueLines[currentLineIndex]));
+    }
+
+    private void AdvanceDialogue()
+    {
+        currentLineIndex++;
+
+        if (currentLineIndex < dialogueLines.Length)
+        {
+            typingCoroutine = StartCoroutine(TypeLine(dialogueLines[currentLineIndex]));
+        }
+        else
+        {
+            EndDialogue();
+        }
+    }
+
+    private IEnumerator TypeLine(string line)
+    {
+        dialogueText.text = "";
+        isTyping = true;
+
+        foreach (char c in line)
+        {
+            dialogueText.text += c;
+            yield return new WaitForSeconds(letraPorLetraVelocidad);
+        }
+
+        isTyping = false;
+    }
+
+    private void EndDialogue()
+    {
+        if (typingCoroutine != null)
+            StopCoroutine(typingCoroutine);
+
+        isDialogueActive = false;
+        isTyping = false;
+        currentLineIndex = 0;
+
+        if (dialoguePanel != null)
+            dialoguePanel.SetActive(false);
+    }
+}

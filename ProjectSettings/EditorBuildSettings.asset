@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/MENU.unity
+    guid: f6c2052ad657bef4db0a6aa90c24726e
+  - enabled: 1
+    path: Assets/Scenes/INTRODUCCION.unity
+    guid: 64c07d3040b797b4db2db5532e66aba0
+  - enabled: 1
+    path: Assets/Scenes/E1.unity
+    guid: 48396dac5686c8e4e9aaf754b6f28307
+  - enabled: 1
+    path: Assets/Scenes/E2.unity
+    guid: b7af3990c11b24243ae4f25e0832315e
+  - enabled: 1
+    path: Assets/Scenes/E3.unity
+    guid: dfb88071244a6ae4aa126c27c3b5d007
+  - enabled: 1
+    path: Assets/Scenes/E5.unity
+    guid: 8e936a1a15234c740bf9650831a8558b
+  - enabled: 1
+    path: Assets/Scenes/QUIZZ E5.1.unity
+    guid: f29d72e1135fd3d4399e77df2eaecd9d
+  - enabled: 1
+    path: Assets/Scenes/E6.unity
+    guid: b3050ae85365c1f4e85b6d34a73cfa50
+  - enabled: 1
+    path: Assets/Scenes/quizz E6.1.unity
+    guid: a1cd181952c975241add7d28fee27427
+  - enabled: 1
+    path: Assets/Scenes/E7.unity
+    guid: d3e21121804770a4385478bb92b93819
+  - enabled: 1
+    path: Assets/Scenes/quizz E7.1.unity
+    guid: 08cfd0f622f203046ac559d565b4e1bf
+  - enabled: 1
+    path: Assets/Scenes/E8.unity
+    guid: 7817509b945f8214292cbc9b78b75fd8
+  - enabled: 1
+    path: Assets/Scenes/quizz E8.1.unity
+    guid: 5dcb0003ec4ce65478f02439314afc6b
+  - enabled: 1
+    path: Assets/Scenes/E9.unity
+    guid: 3cb50267938fc8847a8cd347f9c0c5d8
+  - enabled: 1
+    path: Assets/Scenes/quizz E9.1.unity
+    guid: a83b0271e08e75d4d9e2cff6aab2b787
+  - enabled: 1
+    path: Assets/Scenes/E10.unity
+    guid: bceb29c449625064b8fe788e8b6f9bbc
+  - enabled: 1
+    path: Assets/Scenes/FINAL.unity
+    guid: df31d36bd5fce6244a8ad006fec6887f
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d4498be2d08dfbe4db16cd0a90c67439, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: e7b69a405f5461a42a050f6455871387, type: 2}

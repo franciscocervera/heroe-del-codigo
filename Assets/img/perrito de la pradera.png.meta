@@ -1,0 +1,2925 @@
+fileFormatVersion: 2
+guid: 64800a7dfec7ecf42a7fe6febb21531e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4972380533972976046
+    second: perrito de la pradera_0
+  - first:
+      213: -5465770021396052959
+    second: perrito de la pradera_1
+  - first:
+      213: 8029727466365483748
+    second: perrito de la pradera_2
+  - first:
+      213: 3307509506030045157
+    second: perrito de la pradera_3
+  - first:
+      213: -5774281985397217351
+    second: perrito de la pradera_4
+  - first:
+      213: 7011349640174258861
+    second: perrito de la pradera_5
+  - first:
+      213: 5143110041550368746
+    second: perrito de la pradera_6
+  - first:
+      213: 4034217144615779816
+    second: perrito de la pradera_7
+  - first:
+      213: 7879347399309211337
+    second: perrito de la pradera_8
+  - first:
+      213: -5054086693230370073
+    second: perrito de la pradera_9
+  - first:
+      213: -9169097342893896225
+    second: perrito de la pradera_10
+  - first:
+      213: 9028937287045204333
+    second: perrito de la pradera_11
+  - first:
+      213: -512691727881393147
+    second: perrito de la pradera_12
+  - first:
+      213: 4900118600122882739
+    second: perrito de la pradera_13
+  - first:
+      213: 3191853622996449083
+    second: perrito de la pradera_14
+  - first:
+      213: -1809060753433550016
+    second: perrito de la pradera_15
+  - first:
+      213: 7475190583536119120
+    second: perrito de la pradera_16
+  - first:
+      213: 2596428156903576541
+    second: perrito de la pradera_17
+  - first:
+      213: -3211360668878469271
+    second: perrito de la pradera_18
+  - first:
+      213: -2713536177035623006
+    second: perrito de la pradera_19
+  - first:
+      213: 6186648693609312170
+    second: perrito de la pradera_20
+  - first:
+      213: -899462619222518482
+    second: perrito de la pradera_21
+  - first:
+      213: 1144964342232461041
+    second: perrito de la pradera_22
+  - first:
+      213: -269662504694418600
+    second: perrito de la pradera_23
+  - first:
+      213: 8773848592138908670
+    second: perrito de la pradera_24
+  - first:
+      213: -194092966384340453
+    second: perrito de la pradera_25
+  - first:
+      213: 3452203429412946257
+    second: perrito de la pradera_26
+  - first:
+      213: -1705081291515682420
+    second: perrito de la pradera_27
+  - first:
+      213: 4743415443428199206
+    second: perrito de la pradera_28
+  - first:
+      213: 2199613641674169957
+    second: perrito de la pradera_29
+  - first:
+      213: -2430817504650656682
+    second: perrito de la pradera_30
+  - first:
+      213: 8777024873953323083
+    second: perrito de la pradera_31
+  - first:
+      213: 7123794536547677321
+    second: perrito de la pradera_32
+  - first:
+      213: -7607013175173421415
+    second: perrito de la pradera_33
+  - first:
+      213: -4149777321548063489
+    second: perrito de la pradera_34
+  - first:
+      213: 460189049993802581
+    second: perrito de la pradera_35
+  - first:
+      213: 1006543520050221132
+    second: perrito de la pradera_36
+  - first:
+      213: -3108212856638522094
+    second: perrito de la pradera_37
+  - first:
+      213: -4585692431859113760
+    second: perrito de la pradera_38
+  - first:
+      213: 6231250267798569717
+    second: perrito de la pradera_39
+  - first:
+      213: -7544386189998591116
+    second: perrito de la pradera_40
+  - first:
+      213: 3760205672376754860
+    second: perrito de la pradera_41
+  - first:
+      213: -3771428790744754553
+    second: perrito de la pradera_42
+  - first:
+      213: 3839813080714997811
+    second: perrito de la pradera_43
+  - first:
+      213: 4650680472730548731
+    second: perrito de la pradera_44
+  - first:
+      213: -976255917198936492
+    second: perrito de la pradera_45
+  - first:
+      213: 7652319088558638285
+    second: perrito de la pradera_46
+  - first:
+      213: 3118747725018975214
+    second: perrito de la pradera_47
+  - first:
+      213: 2421587194657669924
+    second: perrito de la pradera_48
+  - first:
+      213: -7163987573170676671
+    second: perrito de la pradera_49
+  - first:
+      213: 8510815770011726668
+    second: perrito de la pradera_50
+  - first:
+      213: -6455837729641960475
+    second: perrito de la pradera_51
+  - first:
+      213: -9126345324107955853
+    second: perrito de la pradera_52
+  - first:
+      213: -4275085723664110464
+    second: perrito de la pradera_53
+  - first:
+      213: -226818500610203276
+    second: perrito de la pradera_54
+  - first:
+      213: -8518660171703659584
+    second: perrito de la pradera_55
+  - first:
+      213: 4822741638989456470
+    second: perrito de la pradera_56
+  - first:
+      213: -7207609355625642655
+    second: perrito de la pradera_57
+  - first:
+      213: -6576409759304514911
+    second: perrito de la pradera_58
+  - first:
+      213: 7767141450475124817
+    second: perrito de la pradera_59
+  - first:
+      213: -2675953687494830881
+    second: perrito de la pradera_60
+  - first:
+      213: 7337314808423600459
+    second: perrito de la pradera_61
+  - first:
+      213: -8640113963906994150
+    second: perrito de la pradera_62
+  - first:
+      213: -8470353669953482040
+    second: perrito de la pradera_63
+  - first:
+      213: 7393712860255653596
+    second: perrito de la pradera_64
+  - first:
+      213: 8052318053139388430
+    second: perrito de la pradera_65
+  - first:
+      213: -1260113437651064793
+    second: perrito de la pradera_66
+  - first:
+      213: 1702307610943493836
+    second: perrito de la pradera_67
+  - first:
+      213: 5947360936576921227
+    second: perrito de la pradera_68
+  - first:
+      213: -3918951887393238542
+    second: perrito de la pradera_69
+  - first:
+      213: 2716905724035583148
+    second: perrito de la pradera_70
+  - first:
+      213: 1588208854947598787
+    second: perrito de la pradera_71
+  - first:
+      213: -6577332199042217463
+    second: perrito de la pradera_72
+  - first:
+      213: -8626377579454085497
+    second: perrito de la pradera_73
+  - first:
+      213: -6140550847909604968
+    second: perrito de la pradera_74
+  - first:
+      213: 5327734593160783039
+    second: perrito de la pradera_75
+  - first:
+      213: -8064214480003795545
+    second: perrito de la pradera_76
+  - first:
+      213: 1400988000946710186
+    second: perrito de la pradera_77
+  - first:
+      213: -4830882864998956619
+    second: perrito de la pradera_78
+  - first:
+      213: -2266737670470134519
+    second: perrito de la pradera_79
+  - first:
+      213: 5649879255950130692
+    second: perrito de la pradera_80
+  - first:
+      213: 9097490368531961987
+    second: perrito de la pradera_81
+  - first:
+      213: -8677246188579272068
+    second: perrito de la pradera_82
+  - first:
+      213: -5650996715530838174
+    second: perrito de la pradera_83
+  - first:
+      213: 2762066127014202255
+    second: perrito de la pradera_84
+  - first:
+      213: 7584715663514769300
+    second: perrito de la pradera_85
+  - first:
+      213: 4803117819654890394
+    second: perrito de la pradera_86
+  - first:
+      213: -2509780277264543891
+    second: perrito de la pradera_87
+  - first:
+      213: -1598613006925520642
+    second: perrito de la pradera_88
+  - first:
+      213: 8800907372089283942
+    second: perrito de la pradera_89
+  - first:
+      213: 891021672628111134
+    second: perrito de la pradera_90
+  - first:
+      213: 6421934371884916081
+    second: perrito de la pradera_91
+  - first:
+      213: 4606315944678492400
+    second: perrito de la pradera_92
+  - first:
+      213: -8240926970862248725
+    second: perrito de la pradera_93
+  - first:
+      213: 3984186850234603568
+    second: perrito de la pradera_94
+  - first:
+      213: 4707605167806291644
+    second: perrito de la pradera_95
+  - first:
+      213: -3443835015266492377
+    second: perrito de la pradera_96
+  - first:
+      213: -3823591989973125826
+    second: perrito de la pradera_97
+  - first:
+      213: 653391121169871420
+    second: perrito de la pradera_98
+  - first:
+      213: -880280294905911992
+    second: perrito de la pradera_99
+  - first:
+      213: 3923554825374555449
+    second: perrito de la pradera_100
+  - first:
+      213: 3070911860031612733
+    second: perrito de la pradera_101
+  - first:
+      213: 3683218280472242537
+    second: perrito de la pradera_102
+  - first:
+      213: -4014453465803844812
+    second: perrito de la pradera_103
+  - first:
+      213: 4711938894582916323
+    second: perrito de la pradera_104
+  - first:
+      213: 4566683020663363365
+    second: perrito de la pradera_105
+  - first:
+      213: -3556747522671611359
+    second: perrito de la pradera_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: perrito de la pradera_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 376
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1c68730c1710540800000000000000
+      internalID: 4972380533972976046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1
+        width: 652
+        height: 651
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12485badf1fa524b0800000000000000
+      internalID: -5465770021396052959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_2
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 651
+        width: 271
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea79eb56925f6f60800000000000000
+      internalID: 8029727466365483748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_3
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 657
+        width: 266
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7062e2f52a6ed20800000000000000
+      internalID: 3307509506030045157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_4
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 648
+        width: 563
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b72673b021addfa0800000000000000
+      internalID: -5774281985397217351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_5
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 344
+        width: 467
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa46aa99515d4160800000000000000
+      internalID: 7011349640174258861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 432
+        width: 315
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefaa5b555fff5740800000000000000
+      internalID: 5143110041550368746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_7
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 511
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed3d9b6e1b6cf730800000000000000
+      internalID: 4034217144615779816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_8
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 509
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c639bd86b0195d60800000000000000
+      internalID: 7879347399309211337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 502
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2a9f12ee64cd9b0800000000000000
+      internalID: -5054086693230370073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_10
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 457
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddc4ddeb82d0c080800000000000000
+      internalID: -9169097342893896225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_11
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 381
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69cb9d00aa3d4d70800000000000000
+      internalID: 9028937287045204333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_12
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 229
+        width: 222
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c2950079d82e8f0800000000000000
+      internalID: -512691727881393147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_13
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 398
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3badb95a7e7b00440800000000000000
+      internalID: 4900118600122882739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_14
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 213
+        width: 325
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b373fbd75fdbb4c20800000000000000
+      internalID: 3191853622996449083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 373
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0432e7e54dce4e6e0800000000000000
+      internalID: -1809060753433550016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_16
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 367
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05de3000b363db760800000000000000
+      internalID: 7475190583536119120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 375
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd35f09f6ad580420800000000000000
+      internalID: 2596428156903576541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_18
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 375
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96786d57c74fe63d0800000000000000
+      internalID: -3211360668878469271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_19
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 349
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5ce925935975ad0800000000000000
+      internalID: -2713536177035623006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 189
+        width: 341
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafa7b465346bd550800000000000000
+      internalID: 6186648693609312170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_21
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 270
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25df7c63877483f0800000000000000
+      internalID: -899462619222518482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_22
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1
+        width: 466
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe2143c00bb3ef00800000000000000
+      internalID: 1144964342232461041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_23
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 198
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85372767167f14cf0800000000000000
+      internalID: -269662504694418600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_24
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 167
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef330870fc8f2c970800000000000000
+      internalID: 8773848592138908670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_25
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 163
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b127245b9717e4df0800000000000000
+      internalID: -194092966384340453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_26
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 165
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1514b8e7ab0b8ef20800000000000000
+      internalID: 3452203429412946257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_27
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 171
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c812b0a69955658e0800000000000000
+      internalID: -1705081291515682420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_28
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 155
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bc3afc63ff3d140800000000000000
+      internalID: 4743415443428199206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_29
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 160
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e971bf3f8968e10800000000000000
+      internalID: 2199613641674169957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_30
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 155
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6540f79cb50044ed0800000000000000
+      internalID: -2430817504650656682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_31
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 139
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4861c4ce914ec970800000000000000
+      internalID: 8777024873953323083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_32
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 161
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984fac3336dccd260800000000000000
+      internalID: 7123794536547677321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_33
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 159
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996621422d57e6690800000000000000
+      internalID: -7607013175173421415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_34
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 153
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcd72433870966c0800000000000000
+      internalID: -4149777321548063489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_35
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 153
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553b766b08be26600800000000000000
+      internalID: 460189049993802581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_36
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c409093aff5f7fd00800000000000000
+      internalID: 1006543520050221132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_37
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 145
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d32c9ffd86dd4d0800000000000000
+      internalID: -3108212856638522094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_38
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 144
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e027dd77095c50c0800000000000000
+      internalID: -4585692431859113760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_39
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 129
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f201be9a19d97650800000000000000
+      internalID: 6231250267798569717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_40
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 135
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47375c86bb4fc4790800000000000000
+      internalID: -7544386189998591116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_41
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2ec68f22fee2430800000000000000
+      internalID: 3760205672376754860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_42
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 139
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7865af72f7139abc0800000000000000
+      internalID: -3771428790744754553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_43
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 133
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3307ae717a1c94530800000000000000
+      internalID: 3839813080714997811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_44
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 136
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf933f4ef398a8040800000000000000
+      internalID: 4650680472730548731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_45
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 136
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456fb7d6a64a372f0800000000000000
+      internalID: -976255917198936492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_46
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 135
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc48a75daaf723a60800000000000000
+      internalID: 7652319088558638285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_47
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 106
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb40d53884084b20800000000000000
+      internalID: 3118747725018975214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_48
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 137
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423843239b43b9120800000000000000
+      internalID: 2421587194657669924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_49
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 136
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c59d53247649c90800000000000000
+      internalID: -7163987573170676671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_50
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 127
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c437750c9dd7c1670800000000000000
+      internalID: 8510815770011726668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_51
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb60251ac14866a0800000000000000
+      internalID: -6455837729641960475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_52
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 124
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3718ffaf745b85180800000000000000
+      internalID: -9126345324107955853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_53
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c28a84f28dba4c0800000000000000
+      internalID: -4275085723664110464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_54
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 131
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47164a286cd2adcf0800000000000000
+      internalID: -226818500610203276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_55
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 117
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3d55725b3a7c980800000000000000
+      internalID: -8518660171703659584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_56
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 123
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654a37bf7f1dde240800000000000000
+      internalID: 4822741638989456470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_57
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 129
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165c6268a7d69fb90800000000000000
+      internalID: -7207609355625642655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_58
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 115
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a20e3fca26ebb4a0800000000000000
+      internalID: -6576409759304514911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_59
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 123
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15838c34ffd6acb60800000000000000
+      internalID: 7767141450475124817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_60
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 111
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4597d8c4a1ddad0800000000000000
+      internalID: -2675953687494830881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_61
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 113
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b415d4981f063d560800000000000000
+      internalID: 7337314808423600459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_62
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 123
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a107e6a8026281880800000000000000
+      internalID: -8640113963906994150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_63
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 117
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c21f7c0732437a80800000000000000
+      internalID: -8470353669953482040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_64
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 114
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde86ce3caebb9660800000000000000
+      internalID: 7393712860255653596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_65
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 123
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0896d73b949fbf60800000000000000
+      internalID: 8052318053139388430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_66
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 95
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728ac1c318d238ee0800000000000000
+      internalID: -1260113437651064793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_67
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 102
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc61bb0c0cfcf9710800000000000000
+      internalID: 1702307610943493836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_68
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ea3b7e245498250800000000000000
+      internalID: 5947360936576921227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_69
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 107
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1541c95061d99c0800000000000000
+      internalID: -3918951887393238542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_70
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caccd597c5364b520800000000000000
+      internalID: 2716905724035583148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_71
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 109
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c11844f9837a0610800000000000000
+      internalID: 1588208854947598787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_72
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a8952963f98b4a0800000000000000
+      internalID: -6577332199042217463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_73
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786ce36cb43f84880800000000000000
+      internalID: -8626377579454085497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_74
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 93
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891df11b98168caa0800000000000000
+      internalID: -6140550847909604968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_75
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 93
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4a8ea826aefe940800000000000000
+      internalID: 5327734593160783039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_76
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ffce08a7261090800000000000000
+      internalID: -8064214480003795545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_77
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa663030a2f417310800000000000000
+      internalID: 1400988000946710186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_78
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 101
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1473021a145fcb0800000000000000
+      internalID: -4830882864998956619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_79
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 99
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90591a0391eea80e0800000000000000
+      internalID: -2266737670470134519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_80
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 93
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e71cabf37686e40800000000000000
+      internalID: 5649879255950130692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_81
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38892e32a47c04e70800000000000000
+      internalID: 9097490368531961987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_82
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 99
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ace15c09a349780800000000000000
+      internalID: -8677246188579272068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_83
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 95
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f92ef6d60a391b0800000000000000
+      internalID: -5650996715530838174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_84
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 93
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b02da2284d45620800000000000000
+      internalID: 2762066127014202255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_85
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 95
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497932ed5b2524960800000000000000
+      internalID: 7584715663514769300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_86
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 91
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93e0ee753a18a240800000000000000
+      internalID: 4803117819654890394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_87
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 99
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f8d5d92287b2dd0800000000000000
+      internalID: -2509780277264543891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_88
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 89
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0a2e4a0f590d9e0800000000000000
+      internalID: -1598613006925520642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_89
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 87
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6659f7e20aa132a70800000000000000
+      internalID: 8800907372089283942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_90
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 90
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e174c2c8d7b8d5c00800000000000000
+      internalID: 891021672628111134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_91
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 85
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d521f494b4f1950800000000000000
+      internalID: 6421934371884916081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_92
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f887c542fbecef30800000000000000
+      internalID: 4606315944678492400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_93
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becd1d1159852ad80800000000000000
+      internalID: -8240926970862248725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_94
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 85
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0381407c4dcaa4730800000000000000
+      internalID: 3984186850234603568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_95
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 87
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe13e945f5c45140800000000000000
+      internalID: 4707605167806291644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_96
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 86
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7202df1cc4a0530d0800000000000000
+      internalID: -3443835015266492377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_97
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 88
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e357f97e75fdfeac0800000000000000
+      internalID: -3823591989973125826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_98
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 79
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3279bc43cf411900800000000000000
+      internalID: 653391121169871420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_99
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8456b575cbd98c3f0800000000000000
+      internalID: -880280294905911992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_100
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d58376354437630800000000000000
+      internalID: 3923554825374555449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_101
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 72
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37e7b9f0121e9a20800000000000000
+      internalID: 3070911860031612733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_102
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969e5c5f28b6d1330800000000000000
+      internalID: 3683218280472242537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_103
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 83
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4331d63a7dbc948c0800000000000000
+      internalID: -4014453465803844812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_104
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 64
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e426fea57b246140800000000000000
+      internalID: 4711938894582916323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_105
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5279270130e106f30800000000000000
+      internalID: 4566683020663363365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perrito de la pradera_106
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 72
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122786bf8f4e3aec0800000000000000
+      internalID: -3556747522671611359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      perrito de la pradera_0: 4972380533972976046
+      perrito de la pradera_1: -5465770021396052959
+      perrito de la pradera_10: -9169097342893896225
+      perrito de la pradera_100: 3923554825374555449
+      perrito de la pradera_101: 3070911860031612733
+      perrito de la pradera_102: 3683218280472242537
+      perrito de la pradera_103: -4014453465803844812
+      perrito de la pradera_104: 4711938894582916323
+      perrito de la pradera_105: 4566683020663363365
+      perrito de la pradera_106: -3556747522671611359
+      perrito de la pradera_11: 9028937287045204333
+      perrito de la pradera_12: -512691727881393147
+      perrito de la pradera_13: 4900118600122882739
+      perrito de la pradera_14: 3191853622996449083
+      perrito de la pradera_15: -1809060753433550016
+      perrito de la pradera_16: 7475190583536119120
+      perrito de la pradera_17: 2596428156903576541
+      perrito de la pradera_18: -3211360668878469271
+      perrito de la pradera_19: -2713536177035623006
+      perrito de la pradera_2: 8029727466365483748
+      perrito de la pradera_20: 6186648693609312170
+      perrito de la pradera_21: -899462619222518482
+      perrito de la pradera_22: 1144964342232461041
+      perrito de la pradera_23: -269662504694418600
+      perrito de la pradera_24: 8773848592138908670
+      perrito de la pradera_25: -194092966384340453
+      perrito de la pradera_26: 3452203429412946257
+      perrito de la pradera_27: -1705081291515682420
+      perrito de la pradera_28: 4743415443428199206
+      perrito de la pradera_29: 2199613641674169957
+      perrito de la pradera_3: 3307509506030045157
+      perrito de la pradera_30: -2430817504650656682
+      perrito de la pradera_31: 8777024873953323083
+      perrito de la pradera_32: 7123794536547677321
+      perrito de la pradera_33: -7607013175173421415
+      perrito de la pradera_34: -4149777321548063489
+      perrito de la pradera_35: 460189049993802581
+      perrito de la pradera_36: 1006543520050221132
+      perrito de la pradera_37: -3108212856638522094
+      perrito de la pradera_38: -4585692431859113760
+      perrito de la pradera_39: 6231250267798569717
+      perrito de la pradera_4: -5774281985397217351
+      perrito de la pradera_40: -7544386189998591116
+      perrito de la pradera_41: 3760205672376754860
+      perrito de la pradera_42: -3771428790744754553
+      perrito de la pradera_43: 3839813080714997811
+      perrito de la pradera_44: 4650680472730548731
+      perrito de la pradera_45: -976255917198936492
+      perrito de la pradera_46: 7652319088558638285
+      perrito de la pradera_47: 3118747725018975214
+      perrito de la pradera_48: 2421587194657669924
+      perrito de la pradera_49: -7163987573170676671
+      perrito de la pradera_5: 7011349640174258861
+      perrito de la pradera_50: 8510815770011726668
+      perrito de la pradera_51: -6455837729641960475
+      perrito de la pradera_52: -9126345324107955853
+      perrito de la pradera_53: -4275085723664110464
+      perrito de la pradera_54: -226818500610203276
+      perrito de la pradera_55: -8518660171703659584
+      perrito de la pradera_56: 4822741638989456470
+      perrito de la pradera_57: -7207609355625642655
+      perrito de la pradera_58: -6576409759304514911
+      perrito de la pradera_59: 7767141450475124817
+      perrito de la pradera_6: 5143110041550368746
+      perrito de la pradera_60: -2675953687494830881
+      perrito de la pradera_61: 7337314808423600459
+      perrito de la pradera_62: -8640113963906994150
+      perrito de la pradera_63: -8470353669953482040
+      perrito de la pradera_64: 7393712860255653596
+      perrito de la pradera_65: 8052318053139388430
+      perrito de la pradera_66: -1260113437651064793
+      perrito de la pradera_67: 1702307610943493836
+      perrito de la pradera_68: 5947360936576921227
+      perrito de la pradera_69: -3918951887393238542
+      perrito de la pradera_7: 4034217144615779816
+      perrito de la pradera_70: 2716905724035583148
+      perrito de la pradera_71: 1588208854947598787
+      perrito de la pradera_72: -6577332199042217463
+      perrito de la pradera_73: -8626377579454085497
+      perrito de la pradera_74: -6140550847909604968
+      perrito de la pradera_75: 5327734593160783039
+      perrito de la pradera_76: -8064214480003795545
+      perrito de la pradera_77: 1400988000946710186
+      perrito de la pradera_78: -4830882864998956619
+      perrito de la pradera_79: -2266737670470134519
+      perrito de la pradera_8: 7879347399309211337
+      perrito de la pradera_80: 5649879255950130692
+      perrito de la pradera_81: 9097490368531961987
+      perrito de la pradera_82: -8677246188579272068
+      perrito de la pradera_83: -5650996715530838174
+      perrito de la pradera_84: 2762066127014202255
+      perrito de la pradera_85: 7584715663514769300
+      perrito de la pradera_86: 4803117819654890394
+      perrito de la pradera_87: -2509780277264543891
+      perrito de la pradera_88: -1598613006925520642
+      perrito de la pradera_89: 8800907372089283942
+      perrito de la pradera_9: -5054086693230370073
+      perrito de la pradera_90: 891021672628111134
+      perrito de la pradera_91: 6421934371884916081
+      perrito de la pradera_92: 4606315944678492400
+      perrito de la pradera_93: -8240926970862248725
+      perrito de la pradera_94: 3984186850234603568
+      perrito de la pradera_95: 4707605167806291644
+      perrito de la pradera_96: -3443835015266492377
+      perrito de la pradera_97: -3823591989973125826
+      perrito de la pradera_98: 653391121169871420
+      perrito de la pradera_99: -880280294905911992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
